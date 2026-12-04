@@ -44,6 +44,7 @@
 ## Структура проекта
 docs/
 ├──diagramma
+└──prototip
 frontend/
 services/
 ├── tournament-service/
